@@ -122,7 +122,7 @@ class FileAvailabilityAnalyzer:
         except ValueError:
             return None
     
-    def search_files(self, start_date: str, end_date: str, dataset_id: str = "3RIMG_L2B_LST") -> Tuple[int, int]:
+    def search_files(self, start_date: str, end_date: str, dataset_id: str = "3RIMG_L2B_CTP") -> Tuple[int, int]:
         """
         Search for files on MOSDAC within a date range.
         
